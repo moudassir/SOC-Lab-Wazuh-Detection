@@ -59,4 +59,4 @@ Voir les détails de la configuration et de l'installation dans [01-Architecture
 ## 👤 À propos
 **Moudassir Enzo ADJIBADE** — Étudiant en Cycle Ingénieur du Numérique (Cybersécurité & Monétique) à l'**ESAIP** (Angers).  
 En recherche d'une **alternance Analyste SOC / Ingénieur Cybersécurité pour septembre 2027**.  
-📫 [Mon profil LinkedIn](https://www.linkedin.com/in/ton-profil)
+📫 [Mon profil LinkedIn](https://www.linkedin.com/in/enzo-adjibade-7243ba398/)
