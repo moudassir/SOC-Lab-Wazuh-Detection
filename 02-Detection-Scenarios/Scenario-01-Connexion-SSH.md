@@ -1,4 +1,4 @@
-# 🔍 Scénario 01 — Détection d'accès distant SSH et suivi de session (PAM)
+# Scénario 01 — Détection d'accès distant SSH et suivi de session (PAM)
 
 ## 1. Contexte & Objectif
 * **Objectif :** Vérifier la remontée des logs en temps réel entre ma machine cible Debian (`debian-Enzo`) et le serveur Wazuh lors d'une connexion SSH depuis Kali Linux.
