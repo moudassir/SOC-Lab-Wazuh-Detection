@@ -35,8 +35,8 @@ flowchart LR
         Debian -- "2. Envoi des logs<br/>(Port 1514/TCP)" --> Wazuh
     end
 ```
+Voir les détails de la configuration et de l'installation dans [01-Architecture-Setup/installation-notes.md](./01-Architecture-Setup/installation-notes.md).
 
-*Détails techniques et commandes d'installation dans [01-Architecture-Setup/installation-notes.md](./01-Architecture-Setup/installation-notes.md).*
 ---
 
 ## 📂 Structure du dépôt
