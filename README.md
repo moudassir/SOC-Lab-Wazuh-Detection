@@ -37,11 +37,10 @@ L'infrastructure repose sur un réseau isolé (*Host-Only / NAT*) hébergé sur 
 
 ## 🔍 Scénarios de détection documentés
 
-| # | Scénario d'attaque | Technique MITRE ATT&CK | Outil d'attaque | Statut |
-| :--- | :--- | :--- | :--- | :--- |
-| 01 | *[À compléter — ex: Brute-Force SSH]* | `T1110` | Hydra / Kali | ✅ Documenté |
-| 02 | *[À compléter — ex: Reconnaissance & Scan réseau]* | `T1046` | Nmap | ✅ Documenté |
-| 03 | *[À compléter — ex: Surveillance d'intégrité de fichiers (FIM)]* | `T1565` / `T1070` | Bash / Linux | ✅ Documenté |
+| # | Scénario d'attaque | Technique MITRE ATT&CK | Outils utilisés | Règles Wazuh (`Rule ID`) | Rapport complet |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **01** | **Accès distant SSH & suivi de session (PAM)** | `T1021.004` (Remote Services: SSH) | SSH / Kali Linux | `5715`, `5501`, `5502` | [Voir le rapport](./02-Detection-Scenarios/Scenario-01-Connexion-SSH.md) |
+| **02** | **Reconnaissance réseau & énumération Web** | `T1595` / `T1595.003` (Active Scanning) | Nmap, Curl | `31101` (HTTP 400/404) | [Voir le rapport](./02-Detection-Scenarios/Scenario-02-Reconnaissance-Web.md) |
 
 ---
 
