@@ -36,7 +36,7 @@ flowchart LR
     end
 ```
 
-(Détails techniques et commandes d'installation dans [`01-Architecture-Setup/installation-notes.md`](./01-Architecture-Setup/installation-notes.md))
+*Détails techniques et commandes d'installation dans [01-Architecture-Setup/installation-notes.md](./01-Architecture-Setup/installation-notes.md).*
 ---
 
 ## 📂 Structure du dépôt
