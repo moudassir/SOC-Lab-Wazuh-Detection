@@ -23,8 +23,20 @@ L'infrastructure repose sur un réseau isolé (*Host-Only / NAT*) hébergé sur 
 | **Endpoint Cible** | Debian Linux / Windows | Machine surveillée (victime des simulations) | Wazuh Agent, SSH, Apache2 / Auditd |
 | **Attaquant** | Kali Linux | Simulation d'intrusions et tests offensifs | Nmap, Hydra, Metasploit, scripts Python/Bash |
 
-*(Schéma d'architecture disponible dans le dossier [`01-Architecture-Setup/`](./01-Architecture-Setup/))*
+```mermaid
+flowchart LR
+    subgraph VMware["🖥️ VMware Workstation Pro (Réseau Host-Only : 192.168.56.0/24)"]
+        direction LR
+        Kali["🐉 Kali Linux 2026.3<br/>(Machine Attaquante)<br/>Nmap • Curl • SSH"]
+        Debian["🐧 debian-Enzo<br/>(Endpoint Cible : 192.168.56.20)<br/>Apache2 • OpenSSH • Wazuh Agent"]
+        Wazuh["🛡️ Ubuntu-SIEM<br/>(Serveur Central)<br/>Wazuh Manager • Indexer • Dashboard"]
 
+        Kali -- "1. Attaques / Scans<br/>(Ports 22 & 80)" --> Debian
+        Debian -- "2. Envoi des logs<br/>(Port 1514/TCP)" --> Wazuh
+    end
+```
+
+*(Détails techniques et commandes d'installation dans [`01-Architecture-Setup/installation-notes.md`](./01-Architecture-Setup/installation-notes.md))*
 ---
 
 ## 📂 Structure du dépôt
