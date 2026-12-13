@@ -22,7 +22,7 @@ Dans l'interface **Wazuh Dashboard (Threat Hunting)**, trois alertes se sont dé
 | `21:22:01` | `debian-Enzo` | **5501** | `3` | `PAM: Login session opened.` | Ouverture de la session utilisateur sur Debian. |
 | `21:22:53` | `debian-Enzo` | **5502** | `3` | `PAM: Login session closed.` | Fermeture de la session (52 secondes plus tard). |
 
-![Preuve détection Wazuh SSH](../scenario-01-wazuh.png)
+![Preuve détection Wazuh SSH](../scenario-01-wazuh.jpg)
 
 ## 4. Rapport d'analyse SOC & Remédiation
 * **Analyse :** C'est une alerte de niveau 3 (informationnelle). Si l'adresse IP est celle d'un administrateur connu, c'est normal. En revanche, une connexion très courte (moins d'1 minute) depuis une IP inconnue peut indiquer un script automatisé ou un test d'intrusion.
