@@ -1,2 +1,51 @@
-# SOC-Lab-Wazuh-Detection
-Home Lab SOC / SIEM avec Wazuh, Debian et Kali Linux — Scénarios de détection, analyse de logs et write-ups CTF.
+# 🛡️ Home Lab SOC / SIEM — Détection & Réponse aux Incidents avec Wazuh
+
+Bienvenue sur mon portfolio technique dédié à la **cybersécurité défensive (Blue Team / SOC)**.  
+Ce dépôt documente la conception de mon laboratoire virtualisé, le déploiement d'un SIEM **Wazuh**, mes scénarios de simulation d'attaques et d'analyse de logs, ainsi que mes synthèses de challenges CTF.
+
+---
+
+## 🎯 Objectifs du laboratoire
+* Déployer et administrer une architecture SIEM opérationnelle en environnement virtualisé (**VMware Workstation Pro**).
+* Simuler des techniques d'attaque courantes depuis **Kali Linux** (cartographiées sur le framework **MITRE ATT&CK**).
+* Analyser la télémétrie, identifier les alertes critiques dans **Wazuh** et rédiger des règles de détection personnalisées (`local_rules.xml`).
+* Appliquer une méthodologie d'analyste SOC (qualification d'alerte, investigation, remédiation).
+
+---
+
+## 🏗️ Architecture du Lab
+
+L'infrastructure repose sur un réseau isolé (*Host-Only / NAT*) hébergé sur **VMware Workstation Pro** :
+
+| Machine | Système d'Exploitation | Rôle dans le Lab | Composants clés |
+| :--- | :--- | :--- | :--- |
+| **Wazuh Server** | Ubuntu / Debian Server | Collecte, indexation et corrélation des logs | Wazuh Manager, Wazuh Indexer, Wazuh Dashboard |
+| **Endpoint Cible** | Debian Linux / Windows | Machine surveillée (victime des simulations) | Wazuh Agent, SSH, Apache2 / Auditd |
+| **Attaquant** | Kali Linux | Simulation d'intrusions et tests offensifs | Nmap, Hydra, Metasploit, scripts Python/Bash |
+
+*(Schéma d'architecture disponible dans le dossier [`01-Architecture-Setup/`](./01-Architecture-Setup/))*
+
+---
+
+## 📂 Structure du dépôt
+
+* **[`01-Architecture-Setup/`](./01-Architecture-Setup/)** : Schéma réseau et notes de configuration des agents et du serveur Wazuh.
+* **[`02-Detection-Scenarios/`](./02-Detection-Scenarios/)** : Rapports détaillés des scénarios d'attaques testés, logs associés et mesures de remédiation.
+* **[`03-CTF-Writeups/`](./03-CTF-Writeups/)** : Notes techniques et enseignements tirés de mes challenges CTF (*TryHackMe Advent of Cyber*, *Root-Me*).
+
+---
+
+## 🔍 Scénarios de détection documentés
+
+| # | Scénario d'attaque | Technique MITRE ATT&CK | Outil d'attaque | Statut |
+| :--- | :--- | :--- | :--- | :--- |
+| 01 | *[À compléter — ex: Brute-Force SSH]* | `T1110` | Hydra / Kali | ✅ Documenté |
+| 02 | *[À compléter — ex: Reconnaissance & Scan réseau]* | `T1046` | Nmap | ✅ Documenté |
+| 03 | *[À compléter — ex: Surveillance d'intégrité de fichiers (FIM)]* | `T1565` / `T1070` | Bash / Linux | ✅ Documenté |
+
+---
+
+## 👤 À propos
+**Moudassir Enzo ADJIBADE** — Étudiant en Cycle Ingénieur du Numérique (Cybersécurité & Monétique) à l'**ESAIP** (Angers).  
+En recherche d'une **alternance Analyste SOC / Ingénieur Cybersécurité pour septembre 2027**.  
+📫 [Mon profil LinkedIn](https://www.linkedin.com/in/ton-profil)
