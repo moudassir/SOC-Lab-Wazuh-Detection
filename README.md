@@ -19,7 +19,7 @@ L'infrastructure repose sur un réseau isolé (*Host-Only / NAT*) hébergé sur 
 
 | Machine | Système d'Exploitation | Rôle dans le Lab | Composants clés |
 | :--- | :--- | :--- | :--- |
-| **Wazuh Server** | Ubuntu / Debian Server | Collecte, indexation et corrélation des logs | Wazuh Manager, Wazuh Indexer, Wazuh Dashboard |
+| **Ubuntu-SIEM** | Ubuntu / Debian Server | Collecte, indexation et corrélation des logs | Wazuh Manager, Wazuh Indexer, Wazuh Dashboard |
 | **Endpoint Cible** | Debian Linux / Windows | Machine surveillée (victime des simulations) | Wazuh Agent, SSH, Apache2 / Auditd |
 | **Attaquant** | Kali Linux | Simulation d'intrusions et tests offensifs | Nmap, Hydra, Metasploit, scripts Python/Bash |
 
